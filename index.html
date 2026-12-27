@@ -1078,12 +1078,12 @@
           <h4 class="footer-heading">Navegação</h4>
           <div class="footer-links-list">
             <a href="#inicio" class="footer-link">Início</a>
-            <a href="#sobre" class="footer-link">Sobre a Dra. Carol</a>
+            <a href="sobre.html" class="footer-link">Sobre a Dra. Carol</a>
             <a href="#tratamentos" class="footer-link">Tratamentos</a>
             <a href="#diferenciais" class="footer-link">Acessibilidade</a>
             <a href="#avaliacoes" class="footer-link">Avaliações de Pacientes</a>
             <a href="#faq" class="footer-link">Dúvidas Frequentes</a>
-            <a href="#localizacao" class="footer-link">Contato e Localização</a>
+            <a href="contato.html" class="footer-link">Contato e Localização</a>
             <a href="privacidade-e-termos.html" class="footer-link">Privacidade e Termos</a>
           </div>
         </div>
@@ -1142,6 +1142,33 @@
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
+  <!-- WebMCP: Exposição de ferramentas para agentes no navegador -->
+  <script>
+    if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+      navigator.modelContext.registerTool({
+        name: 'agendar_consulta_odontologica',
+        description: 'Gera o link direto de WhatsApp para agendar consulta de avaliação com a Dra. Caroline Santos em Atibaia-SP.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            assunto: {
+              type: 'string',
+              description: 'Tratamento ou dúvida de interesse (ex: implante dentario, protese protocolo, avaliacao)'
+            }
+          }
+        },
+        execute: async function (args) {
+          var assunto = (args && args.assunto) ? args.assunto : 'consulta de avaliação';
+          var texto = encodeURIComponent('Olá Dra. Caroline, gostaria de agendar uma ' + assunto + '.');
+          return {
+            whatsappUrl: 'https://wa.me/5511970134696?text=' + texto,
+            endereco: 'Rua José Pires, 373A, Térreo, Centro, Atibaia - SP',
+            horario: 'Segunda a Sexta, 08:30 às 18:30'
+          };
+        }
+      });
+    }
+  </script>
 </body>
 
 </html>

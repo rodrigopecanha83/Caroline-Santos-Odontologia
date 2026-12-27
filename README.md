@@ -25,6 +25,10 @@ Desenvolvido por **Rodrigo Peçanha**.
 O código-fonte e os recursos visuais contidos neste repositório são exibidos publicamente **exclusivamente para fins de demonstração de portfólio acadêmico e profissional**. Não é permitida a cópia, redistribuição ou uso comercial sem autorização prévia por escrito. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ## Histórico de Versões
+### v1.0.4 - 2026-12-27
+- Adicionado registro de ferramenta WebMCP (`navigator.modelContext.registerTool`) em `index.html`.
+- Criadas páginas dedicadas `sobre.html` e `contato.html` com links no rodapé e no `sitemap.xml`.
+
 ### v1.0.3 - 2026-12-27
 - Criada página `privacidade-e-termos.html` (LGPD e Termos de Uso) e adicionada ao `sitemap.xml`.
 - Atualizados links do rodapé em `index.html` para incluir `Contato e Localização` e `Privacidade e Termos`.

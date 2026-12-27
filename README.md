@@ -23,3 +23,9 @@ Copyright © 2026 Caroline Santos Odontologia.
 Desenvolvido por **Rodrigo Peçanha**.
 
 O código-fonte e os recursos visuais contidos neste repositório são exibidos publicamente **exclusivamente para fins de demonstração de portfólio acadêmico e profissional**. Não é permitida a cópia, redistribuição ou uso comercial sem autorização prévia por escrito. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## Histórico de Versões
+### v1.0.1 - 2026-12-27
+- Adicionado `llms.txt` na raiz para otimização de leitura por IAs (GEO).
+- Enriquecido Schema.org (`Dentist`) em `index.html` com `sameAs` (Instagram e Google Maps).
+- Ajustada a hierarquia semântica do `<h1>` na página inicial para priorizar palavras-chave locais.

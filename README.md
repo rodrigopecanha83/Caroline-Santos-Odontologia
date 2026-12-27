@@ -25,6 +25,12 @@ Desenvolvido por **Rodrigo Peçanha**.
 O código-fonte e os recursos visuais contidos neste repositório são exibidos publicamente **exclusivamente para fins de demonstração de portfólio acadêmico e profissional**. Não é permitida a cópia, redistribuição ou uso comercial sem autorização prévia por escrito. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ## Histórico de Versões
+### v1.0.2 - 2026-12-27
+- Adicionado MCP Server Card em `.well-known/mcp/server-card.json` (SEP-1649).
+- Adicionada diretiva `Content-Signal` no `robots.txt`.
+- Configurados cabeçalhos `Link` (RFC 8288) e resposta `text/markdown` no `.htaccess`.
+- Adicionado `@type: ["Dentist", "LocalBusiness"]` no Schema.org do `index.html`.
+
 ### v1.0.1 - 2026-12-27
 - Adicionado `llms.txt` na raiz para otimização de leitura por IAs (GEO).
 - Enriquecido Schema.org (`Dentist`) em `index.html` com `sameAs` (Instagram e Google Maps).
